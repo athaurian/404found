@@ -30,8 +30,8 @@ A report describes one lost or found item. Each report stores the contact method
 
 ## Relationships
 
-- **Report:** Stands alone in the MVP. The row stores `reporterName` privately, so an account record is not required
-- **User to Report:** SSO UI sign-in adds a `User` model, and one user can create a set of reports. The `authorId` field identifies the report owner for edit and delete checks
+- **Report:** Stands alone in the MVP. The row stores `reporterName` privately, so an account record is not required.
+- **User to Report:** SSO UI sign-in adds a `User` model, and one user can create a set of reports. The `authorId` field identifies the report owner for edit and delete checks.
 
 ```mermaid
 flowchart LR
